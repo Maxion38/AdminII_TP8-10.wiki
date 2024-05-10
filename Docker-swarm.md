@@ -21,7 +21,7 @@ Ici nous publions le port 8080 sur tous les vps que le service gère. Ici --repl
 |--------------|-------|----------------------|--------|---------------|------------------------|-------|-------|
 | pswbjdua02yv | web.1 | maxion78/site-test:1 | ubuntu | Running       | Running 18 seconds ago |       |       |
 | hzh6gq9mc2ou | web.2 | maxion78/site-test:1 | Maxime | Running       | Running 35 seconds ago |       |       |
-|              |       |                      |        |               |                        |       |       |
+
 
 * Pour mettre à jour un service sans le stopper
 Il faut utiliser docker, par example :<br>
